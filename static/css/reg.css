@@ -1,0 +1,36 @@
+.register{
+    /* background-color: rgba(255, 255, 0, 0.541); */
+    background-image: url('/static/images/hreg.jpg');
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    /* border: 1px solid black; */
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgba(128, 128, 128, 0.5);
+}
+h1{
+    text-align: center;
+}
+input{
+    background-color: whitesmoke;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+input[type='submit']{
+    background-color: skyblue;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+input[type='submit']:hover{
+    background-color: rgb(76, 192, 238);
+}

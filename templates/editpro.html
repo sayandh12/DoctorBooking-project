@@ -1,0 +1,16 @@
+{%extends 'base.html'%}
+
+{%block content%}
+<link rel="stylesheet" href="/static/css/editpro.css">
+
+<div class="editpro">
+    <form method="post">
+        {%csrf_token%}
+        <h2>Edit/Update</h2>
+        {{form}}
+        <input type="submit">
+    </form>
+
+</div>
+
+{%endblock%}

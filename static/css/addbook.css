@@ -1,0 +1,36 @@
+.addbook{
+    min-height: 100vh;
+    /* background-color: rgba(255, 255, 0, 0.541); */
+    background-image: url('/static/images/res.jpg');
+    background-size: cover;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid black;
+    gap: 15px;
+    height: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgba(128, 128, 128, 0.486);
+}
+textarea{
+    height: 80px;
+}
+label{
+    font-size: 18px;
+    font-weight: bold;
+    width: 100px;
+}
+input[type='submit']{
+    width: 150px;
+    background-color: rgba(0, 0, 255, 0.603);
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+}

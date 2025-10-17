@@ -1,0 +1,17 @@
+{%extends 'base.html'%}
+
+{%block content%}
+<link rel="stylesheet" href="/static/css/booking_sucess.css">
+
+<div class="success">
+    <div class="success_title">
+        <span class="material-symbols-outlined">
+            check_box
+        </span>
+        <h2>Booking Confirmed</h2>
+    </div>
+    <p>Thank you, your appointment has been successfully booked.</p>
+    <a href="{% url 'home' %}">Back to Home</a>
+</div>
+
+{%endblock%}

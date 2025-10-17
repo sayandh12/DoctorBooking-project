@@ -1,0 +1,16 @@
+{%extends 'base.html' %}
+
+{%block content%}
+<link rel="stylesheet" href="/static/css/addbook.css">
+
+
+<div class="addbook">
+    <form method="post">
+        {%csrf_token%}
+        <h2>Add your reason here..</h2>
+        {{form}}
+        <input type="submit">
+    </form>
+</div>
+
+{%endblock%}

@@ -1,0 +1,19 @@
+{%extends 'base.html'%}
+
+{%block content%}
+<link rel="stylesheet" href="/static/css/profile.css">
+
+<div class="profilepage">
+    <div class="formpage">
+        <h2>Profile Page</h2>
+        <p>Username :   {{pro.user}}</p>
+        <p>Bio  :   {{pro.bio}}</p>
+        <p>Email    :   {{pro.email}}</p>
+        
+        <a href="{% url 'editpro' %}">
+            <button>Edit/Update</button>
+        </a>
+    </div>
+</div>
+
+{%endblock%}

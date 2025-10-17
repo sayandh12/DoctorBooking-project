@@ -1,0 +1,19 @@
+{%extends 'base.html'%}
+
+{%block content%}
+<link rel="stylesheet" href="/static/css/home.css">
+<div class="home">
+    <h2> Welcome to Doctors Booking Site - Book Your Doctor Appointment Online!</h2>
+    <h3>Your Health, Our Priority</h3>
+
+    {% if user.is_authenticated%}
+    <button>
+        <a class="click" href="{% url 'docs'%}">Click here to get Doctors appointment</a>
+    </button>
+    <button>
+        <a class="click" href="{% url 'patview'%}">Click here to view your booking status</a>
+    </button>
+    {%endif%}
+</div>
+
+{%endblock%}

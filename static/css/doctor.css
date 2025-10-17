@@ -1,0 +1,20 @@
+.doctorpage{
+    min-height: 100vh;
+    background-image: url('/static/images/docs.jpg');
+    background-size: cover;
+    padding: 20px;
+}
+a{
+    font-size: 18px;
+    text-decoration: none;
+}
+.doctors{
+    background-color: rgba(245, 222, 179, 0.637);
+    width: 350px;
+    height: 500px;
+    padding: 10px;
+    border-radius: 10px;
+}
+li{
+    padding: 5px;
+}

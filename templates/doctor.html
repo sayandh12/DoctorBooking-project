@@ -1,0 +1,22 @@
+{%extends 'base.html'%}
+
+{%block content%}
+<link rel="stylesheet" href="/static/css/doctor.css">
+
+<div class="doctorpage">
+    <h2>Book your Doctors here..</h2>
+
+    <div class="doctors">
+        {% for i in doc %}
+        
+        <li>
+            <a href="{% url 'bookdoc' i.id %}">
+                Dr.{{i.username}}
+            </a>
+        </li>
+        
+        {%endfor%}
+    </div>
+</div>
+
+{%endblock%}

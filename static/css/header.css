@@ -1,0 +1,19 @@
+nav{
+    background-color: skyblue;
+    position: sticky;
+    top: 0;
+    
+}
+.nav-link{
+    font-size: 18px;
+    font-weight: bold;
+    
+}
+.nav-item{
+    padding-left: 20px;
+
+}
+.navbar-brand{
+    font-size: 25px;
+    font-weight: bold;
+}

@@ -1,0 +1,24 @@
+{%extends 'base.html'%}
+
+{%block content%}
+<link rel="stylesheet" href="/static/css/patview.css">
+
+<div class="patview">
+    <h2>View Your Booking Status</h2>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Doctor</th>
+            <th>Status</th>
+        </tr>
+        {%for i in book%}
+        <tr>
+            <td>{{i.user}}</td>
+            <td>{{i.doctor}}</td>
+            <td>{{i.bookingstatus}}</td>
+        </tr>
+        {%endfor%}
+    </table>
+</div>
+
+{%endblock%}

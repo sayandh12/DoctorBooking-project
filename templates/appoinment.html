@@ -1,0 +1,27 @@
+{%extends 'base.html'%}
+
+{%block content%}
+<link rel="stylesheet" href="/static/css/app.css">
+
+    <div class="appoinment">
+
+        <h2>Appointments</h2>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Reason</th>
+            </tr>
+            {% for i in app %}
+            <tr>     
+                <td>{{i.user}}</td>
+                <td>{{i.reason}}</td>
+                <td class="ac"><a class='accept' href="{% url 'accept' i.id%}">Accept</a></td>
+                <td class="ac"><a class='reject' href="{% url 'reject' i.id%}">Reject</a></td>
+            </tr>
+            {%endfor%}
+            
+        </table>
+
+    </div>
+
+{%endblock%}

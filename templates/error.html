@@ -1,0 +1,25 @@
+{%extends 'base.html'%}
+
+{%block content%}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/static/css/error.css">
+</head>
+<body>
+    <div class="error">
+        <div class="error-content">
+            <h1>Error!</h1>
+            <p>You are not authorised to access this page</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis expedita recusandae hic illum voluptates itaque quas voluptas odit exercitationem! Quia nostrum maxime consectetur eveniet! Optio magni officiis ipsum sed delectus?</p>    
+            <a href="{% url 'home' %}">Back to Home Page</a>
+        </div>
+    </div>
+</body>
+</html>
+
+{%endblock%}
